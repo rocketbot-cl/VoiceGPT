@@ -6,6 +6,7 @@
   
 Envie um áudio e receba os dados conforme template criado no VoiceGPT.  
 
+*Read this in other languages: [English](README.md), [Português](README.pr.md), [Español](README.es.md)*
 
 ## Como instalar este módulo
   
@@ -17,8 +18,11 @@ Para instalar o módulo no Rocketbot Studio, pode ser feito de duas formas:
 ## Overview
 
 
-1. Obter o template do audio  
-Obtém os dados indicados no modelo VoiceGPT de um áudio  
+1. Analisar áudio  
+Obtém os dados indicados no modelo VoiceGPT de um áudio
+
+2. Obter informação do áudio  
+Obtenha toda a informaçõ de um audio, como o artista, a duração, etc.  
 
 
 
@@ -33,5 +37,5 @@ Obtém os dados indicados no modelo VoiceGPT de um áudio
 
 ### License
   
-![MIT](https://camo.githubusercontent.com/107590fac8cbd65071396bb4d04040f76cde5bde/687474703a2f2f696d672e736869656c64732e696f2f3a6c6963656e73652d6d69742d626c75652e7376673f7374796c653d666c61742d737175617265)  
-[MIT](http://opensource.org/licenses/mit-license.ph)
+![MIT](https://img.shields.io/github/license/instaloader/instaloader.svg)  
+[MIT](https://opensource.org/license/mit)
